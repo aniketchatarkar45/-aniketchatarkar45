@@ -50,25 +50,26 @@ I'm Aniket Chatarkar, a BCA graduate passionate about Java development, problem-
 
 ## 🚀 My Projects
 
-### 1. Smart Expense Tracker
+### 1. SkillExchange – Skill-Sharing Web Application
+**Duration:** April 2026 – July 2026
 
-**Technologies:** Java, Spring Boot, Spring Security, React.js, JPA, MySQL, REST APIs.
+**Technologies:** Java, Servlets, JSP, JDBC, SQL, HTML, CSS, JavaScript
 
-- Developed an expense management application.
-- Implemented CRUD operations for expense management across 10+ categories.
-- Developed REST API endpoints for frontend-backend communication.
-- Implemented authentication and security using Spring Security.
-- Tested 6 API endpoints using Postman.
+- Developed a collaborative skill-sharing web application that enables users to teach and learn skills through a non-monetary exchange model.
+- Implemented user registration, authentication, session management, and profile management.
+- Developed skill search functionality to help users discover and exchange skills.
+- Implemented CRUD operations for managing user profiles and skill-related data using Java Servlets, JSP, JDBC, and SQL database integration.
 
-### 2. Travel Itinerary Planner
+### 2. Next Horizon – Job Readiness Analyzer
+**Duration:** June 2026 – November 2026
 
-**Technologies:** Java, Servlets, JSP, JDBC, SQL, HTML, CSS, Bootstrap, JavaScript.
+**Technologies:** Java 25, React.js, JDBC, Servlets, Oracle AI Database, REST APIs
 
-- Developed a web-based travel planning application.
-- Implemented destination search functionality.
-- Created day-wise travel itinerary planning.
-- Integrated database operations using JDBC and SQL.
-- Worked on frontend design and application functionality as part of a student team.
+- Developed a full-stack career readiness platform that evaluates user skills against job role requirements to identify skill gaps and assess job readiness.
+- Implemented secure authentication, weighted readiness calculations, skill gap analysis, and intelligent skill prioritization.
+- Developed personalized learning roadmaps to help users improve their job readiness.
+- Built RESTful APIs using Java Servlets and JDBC, following a layered Servlet-Service-DAO architecture.
+- Integrated Oracle AI Database for data persistence.
 
 ---
 
