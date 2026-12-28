@@ -1,98 +1,106 @@
 # 👋 Hi, I'm Aniket Chatarkar
 
-
-<h3 align="center">💻 Java Full Stack Developer | BCA Graduate</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Java+Developer;Full+Stack+Developer;Spring+Boot+Enthusiast;Always+Learning+New+Technologies" alt="Typing SVG" />
-</p>
-
+### 💻 Java Full Stack Developer | BCA Graduate | Aspiring Software Developer
 
 ---
 
 ## ✨ About Me
 
-I'm Aniket Chatarkar, a Java Full Stack Developer passionate about building practical applications, solving problems, and continuously improving my programming skills.
+I'm Aniket Chatarkar, a BCA graduate passionate about Java development, problem-solving, and building practical software applications.
 
-- 🎓 BCA Graduate from Deogiri College, Chhatrapati Sambhajinagar.
-- 💻 Currently enhancing my Java Full Stack development skills at Naresh IT.
-- ☕ Learning Core Java, Advanced Java, Spring Boot and Web Technologies.
-- 🌱 Exploring full-stack development and database management.
-- 🚀 Interested in building real-world software applications.
-- 🤝 Open to learning opportunities and collaborating on projects.
+- 🎓 BCA Graduate from Deogiri College, Dr. Babasaheb Ambedkar Marathwada University.
+- ☕ Currently pursuing Java Full Stack training at Naresh IT.
+- 💻 Interested in Java Backend and Full Stack Development.
+- 🌱 Continuously improving my programming and problem-solving skills.
+- 🚀 Enjoy building real-world applications and learning new technologies.
+- 🤝 Open to entry-level Java Developer opportunities and collaboration.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
 
 **Programming Languages**
 
-\
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+**Frontend Technologies**
 
-**Frontend Development**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
+**Backend Technologies**
 
-
-\
-
-
-**Backend Development**
-
-
-\
-
+![Java](https://img.shields.io/badge/Core_Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JDBC](https://img.shields.io/badge/JDBC-4479A1?style=for-the-badge)
+![Servlets](https://img.shields.io/badge/Servlets-orange?style=for-the-badge)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 
 **Database & Tools**
 
-
-
-
-\
-
+![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 My Projects
 
 ### 1. Smart Expense Tracker
 
-- Developed an expense management application.
-- Implemented expense CRUD operations and category management.
-- Built REST APIs with Spring Boot and Spring Security.
-- Integrated React frontend with MySQL database.
+**Technologies:** Java, Spring Boot, Spring Security, React.js, JPA, MySQL, REST APIs.
 
-**Technologies:** Java, Spring Boot, Spring Security, React, JPA, MySQL.
+- Developed an expense management application.
+- Implemented CRUD operations for expense management across 10+ categories.
+- Developed REST API endpoints for frontend-backend communication.
+- Implemented authentication and security using Spring Security.
+- Tested 6 API endpoints using Postman.
 
 ### 2. Travel Itinerary Planner
 
-- Developed a web application for travel planning.
+**Technologies:** Java, Servlets, JSP, JDBC, SQL, HTML, CSS, Bootstrap, JavaScript.
+
+- Developed a web-based travel planning application.
 - Implemented destination search functionality.
 - Created day-wise travel itinerary planning.
-- Used JDBC for database connectivity.
-
-**Technologies:** Java, Servlets, JSP, JDBC, SQL, Bootstrap, JavaScript.
+- Integrated database operations using JDBC and SQL.
+- Worked on frontend design and application functionality as part of a student team.
 
 ---
 
-## 📊 GitHub Statistics
+## 🎓 Education
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+| Qualification | Institution | Year | Score |
+|---|---|---|---|
+| BCA | Deogiri College, BAMU | 2023–2026 | 6.92 CGPA |
+| HSC | SKVK Washim | 2022 | 80.81% |
+| SSC | SKVK Washim | 2020 | 75.00% |
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true)" /> \</p>
+---
+
+## 📚 Professional Training
+
+**Java Full Stack Development – Naresh IT**
+
+- Core Java
+- Advanced Java
+- Spring Framework / Spring Boot
+- Practical programming and hands-on lab practice
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/aniketchatarkar/](https://www.linkedin.com/in/aniketchatarkar/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aniketchatarkar/)
 
 ---
 
-\<p align="center">
-&#x20; 💡 \<i>"Learning every day, building every day, growing every day."\</i>
-\</p>
+### 💡 My Developer Motto
 
-\<p align="center">
-&#x20; ⭐ Thanks for visiting my profile!
-\</p>
+*Keep Learning. Keep Building. Keep Growing.*
+
+⭐ Thanks for visiting my GitHub profile!
